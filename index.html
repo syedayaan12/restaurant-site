@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heaven for Food Lovers - Leave a Review!</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        .banner {
+            width: 100%;
+            height: 200px;
+            background: linear-gradient(135deg, #ff6b6b, #4ecdc4);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        .banner::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('https://via.placeholder.com/1200x200/ffffff/000000?text=Map+Icon') no-repeat center;
+            background-size: cover;
+            opacity: 0.1;
+        }
+        .banner-content {
+            z-index: 1;
+            max-width: 800px;
+        }
+        .banner h1 {
+            font-size: 2.5em;
+            margin: 0;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        .banner p {
+            font-size: 1.2em;
+            margin: 10px 0;
+        }
+        .banner a {
+            display: inline-block;
+            background: #fff;
+            color: #ff6b6b;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+        .banner a:hover {
+            background: #f0f0f0;
+        }
+        .stars {
+            font-size: 1.5em;
+            margin: 10px 0;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .section {
+            margin-bottom: 40px;
+        }
+        .section h2 {
+            color: #ff6b6b;
+            text-align: center;
+        }
+        .testimonials {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+        .testimonial {
+            background: #f9f9f9;
+            padding: 20px;
+            margin: 10px;
+            border-radius: 5px;
+            width: 300px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .testimonial .stars {
+            font-size: 1.2em;
+        }
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="banner">
+        <div class="banner-content">
+            <h1>Love This Spot? Share Your Review!</h1>
+            <p>A heaven for food lovers! Help others discover the best experiences. Leave a review on Google Maps and let your voice be heard!</p>
+            <div class="stars">⭐⭐⭐⭐⭐</div>
+            <a href="https://maps.app.goo.gl/Y6vVqdcDaycSG54y7" target="_blank">Leave a Review Now</a>
+        </div>
+    </div>
+
+    <div class="container">
+        <section class="section">
+            <h2>About This Place</h2>
+            <p>This location is a paradise for food enthusiasts, offering delicious dishes that tantalize the taste buds. Whether you're a local or a visitor, it's the perfect spot to indulge in culinary delights. Share your thoughts to help more people find this hidden gem!</p>
+        </section>
+
+        <section class="section">
+            <h2>What People Are Saying</h2>
+            <div class="testimonials">
+                <div class="testimonial">
+                    <p>"Absolutely amazing! The flavors are out of this world. A must-visit for food lovers."</p>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>- Jane Doe</p>
+                </div>
+                <div class="testimonial">
+                    <p>"Heaven on a plate! I can't stop thinking about the food here."</p>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>- John Smith</p>
+                </div>
+                <div class="testimonial">
+                    <p>"Best dining experience ever. Highly recommend leaving a review!"</p>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>- Emily Johnson</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2023 Heaven for Food Lovers. All rights reserved. <a href="https://maps.app.goo.gl/Y6vVqdcDaycSG54y7" style="color: #4ecdc4;">View on Google Maps</a></p>
+    </footer>
+</body>
+</html>
